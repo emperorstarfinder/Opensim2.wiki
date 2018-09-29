@@ -6,6 +6,6 @@
   * [Changelog](Changelog)
 * User Guide
   * [User Guide](User-Guide)
-  * [Installation] (Installation)
-  * [Setup] (Setup)
-  * [Console Commands] (Console-Commands)
+  * [Installation Guide](Installation)
+  * [Setup Guide](Setup)
+  * [Console Commands](Console-COmmands)
