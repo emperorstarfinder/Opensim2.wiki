@@ -1,7 +1,7 @@
 * [Home](Home)
 * [Project Goals](Project-Goals)
 * FAQ
-  * FAQ (FAQ)
+  * [FAQ](FAQ)
 * Development
   * [Changelog](Changelog)
 * User Guide
